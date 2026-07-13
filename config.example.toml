@@ -1,0 +1,20 @@
+# Copia esto a config.toml y edítalo. Requiere Python 3.11+ para leer TOML;
+# si no, usa las variables de entorno equivalentes (ver README).
+
+# LLM: "openai" (cubre OpenAI, DeepSeek, OpenRouter, Groq, Ollama) o "anthropic".
+provider = "openai"
+model = "gpt-4o-mini"
+base_url = "https://api.openai.com/v1"   # p.ej. https://api.deepseek.com/v1  o  http://localhost:11434/v1 (Ollama)
+# api_key = "sk-..."                     # mejor por variable de entorno CRATEDIG_API_KEY
+
+# Idioma de la salida.
+language = "es"
+
+# Tu gusto BASE: solo el punto de partida, el algoritmo empuja hacia afuera.
+taste = "hip-hop y rap en espanol, urbano latino, rock espanol; abierto a jazz, clasica, city pop japones e indie"
+
+# Fichero de memoria (dedup). Se crea solo.
+history_path = "history.tsv"
+
+# Fuentes editoriales que prioriza (curacion humana).
+sources = "Bandcamp Daily, KEXP, NPR Music, Gilles Peterson, La Blogotheque, Pitchfork, MusicBrainz, ListenBrainz"

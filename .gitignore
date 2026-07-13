@@ -1,0 +1,5 @@
+config.toml
+history.tsv
+.env
+__pycache__/
+*.pyc
