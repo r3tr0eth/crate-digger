@@ -3,3 +3,5 @@ history.tsv
 .env
 __pycache__/
 *.pyc
+cratedig.db*
+my_spotify_data*
